@@ -2,7 +2,7 @@
   "name": "kampus-market",
   "version": "1.0.0",
   "description": "Mobil Programlama Laboratuvarı: Kampüs Market Uygulaması - Expo Router v4 ile Çok Ekranlı Alışveriş Uygulaması",
-  "author": "Serkan Yaylacı (2410238523)",
+  "author": "Serkan Yaylacı",
   "main": "expo-router/entry",
   "scripts": {
     "start": "expo start",

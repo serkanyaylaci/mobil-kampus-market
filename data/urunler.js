@@ -1,7 +1,7 @@
 /**
  * Kampüs Market - Yerel Ürün Veri Kaynağı
  * Mobil Programlama Laboratuvarı
- * Öğrenci: Serkan Yaylacı (2410238523)
+ * Öğrenci: Serkan Yaylacı
  */
 
 export const urunler = [

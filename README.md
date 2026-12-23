@@ -2,7 +2,6 @@
 
 **Ders:** Mobil Programlama  
 **Öğrenci Adı Soyadı:** Serkan Yaylacı  
-**Öğrenci No:** 2410238523  
 **Tarih:** 3 Kasım 2026  
 **Çalışma Ortamı:** Node.js v22, React Native 0.86, Expo Router v4 (SDK 57), Safe Area Context  
 
